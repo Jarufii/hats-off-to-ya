@@ -1,0 +1,17 @@
+🌍 UMDC – United Management Donation Center
+UMDC is a community-driven platform dedicated to bringing relief and doing good by connecting resources to those in need. Individuals and organizations can use the site to donate essential items, services, or support, ensuring that help reaches the right people at the right time.  
+
+At its core, UMDC is built on the values of **helping, caring, and empowering communities**. The platform provides a simple, accessible way for donors and organizations to collaborate in addressing urgent needs and fostering sustainable development.  
+
+⚙️ Technical Foundation
+UMDC is developed using modern web technologies to ensure reliability, scalability, and user-friendly interaction:
+- **Frontend:** HTML, CSS, JavaScript  
+- **Backend:** PHP, Laravel framework  
+- **Database:** SQL  
+- **Local Development Environment:** XAMPP  
+
+This stack allows UMDC to deliver a secure, responsive, and efficient platform for community engagement and resource sharing.  
+
+✨ Improved Tagline
+*"UMDC – A platform built to care, connect, and create lasting impact in communities."*
+

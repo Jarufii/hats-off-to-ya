@@ -1,0 +1,36 @@
+services:
+  web:
+    build: .
+    ports:
+      - "80:80"
+    volumes:
+      - ./:/var/www/html
+    environment:
+      MYSQL_HOST: db
+      MYSQL_USER: root
+      MYSQL_PASSWORD: Malijan321
+      MYSQL_DB: umdc
+    depends_on:
+      - db
+  db:
+    image: mysql:8.0.45
+    environment:
+      MYSQL_ROOT_PASSWORD: Malijan321
+      MYSQL_DATABASE: umdc
+    ports:
+      - "3306:3306"
+    restart: unless-stopped
+    volumes:
+      - mysql-data:/var/lib/mysql
+  
+  phpmyadmin:
+    image: phpmyadmin:latest
+    ports:
+      - "8080:80"
+    environment:
+      PMA_HOST: db
+      PMA_USER: root
+      PMA_PASSWORD: Malijan321
+  
+volumes:
+    mysql-data:
